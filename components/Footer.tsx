@@ -36,9 +36,16 @@ const COLUMNS = [
 
 // TODO real social links — delete any you do not use
 const SOCIALS = [
-  { label: "Instagram", href: "#", d: "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm5 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm5.5-1.5v.01" },
-  { label: "X", href: "#", d: "M4 4l16 16M20 4 4 20" },
-  { label: "LinkedIn", href: "#", d: "M5 9v10M5 5v.01M10 19V9m0 4a4 4 0 0 1 8 0v6" },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/gaby_talk_official/",
+    d: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm6.5-1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z",
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=61595413764474",
+    d: "M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8h3.4Z",
+  },
 ];
 
 export default function Footer() {
