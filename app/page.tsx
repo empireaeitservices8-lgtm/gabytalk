@@ -85,12 +85,12 @@ const STEPS: Step[] = [
 
 const REVIEWS: Review[] = [
   {
-    name: "Robert Mason",
+    name: "Arjun Mohan",
     avatar: "/images/avatar-5.webp",
     text: "Amazing experience! I joined a room on my first day and ended up chatting for an hour. The people are friendly and the voice quality is great. I've made real friends here!",
   },
   {
-    name: "William Blake",
+    name: "Sneha Rajesh",
     avatar: "/images/avatar-6.webp",
     text: "Highly impressed! The rooms are well moderated, so conversations stay respectful. It's the easiest way I've found to talk with new people about things I enjoy. Five stars!",
   },

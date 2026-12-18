@@ -34,17 +34,21 @@ const COLUMNS = [
   },
 ];
 
-// TODO real social links — delete any you do not use
 const SOCIALS = [
   {
     label: "Instagram",
-    href: "https://www.instagram.com/gaby_talk_official/",
+    href: "https://www.instagram.com/gaby_talk_official",
     d: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm6.5-1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z",
   },
   {
     label: "Facebook",
     href: "https://www.facebook.com/profile.php?id=61595413764474",
     d: "M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8h3.4Z",
+  },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@gabytalkofficial",
+    d: "M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17ZM10 15l5-3-5-3v6Z",
   },
 ];
 
@@ -94,7 +98,7 @@ export default function Footer() {
               <ul className="ft-social">
                 {SOCIALS.map((s) => (
                   <li key={s.label}>
-                    <a href={s.href} aria-label={s.label} className="ft-ico">
+                    <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} className="ft-ico">
                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
                         <path d={s.d} />
                       </svg>
