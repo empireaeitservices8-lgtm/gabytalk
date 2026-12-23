@@ -1,7 +1,4 @@
 import type { Metadata } from "next";
-import { Outfit } from "next/font/google";
-
-const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
   title: "Features | Gaby Talk",
@@ -36,7 +33,7 @@ const bundles = [
 
 export default function FeaturesPage() {
   return (
-    <main className={`gt ${outfit.className}`}>
+    <main className="gt font-[family-name:var(--font-outfit)]">
       <style>{css}</style>
 
       <section className="hero">

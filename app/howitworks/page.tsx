@@ -1,7 +1,4 @@
 import type { Metadata } from "next";
-import { Outfit } from "next/font/google";
-
-const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
   title: "How it works | Gaby Talk",
@@ -58,7 +55,7 @@ const keyframes = `
 export default function HowItWorksPage() {
   return (
     <main
-      className={`${outfit.className} min-h-screen leading-normal text-[#26263A] [background:radial-gradient(60rem_36rem_at_0%_0%,#FFF9E0,transparent_60%),radial-gradient(60rem_40rem_at_100%_100%,#F3F0FD,transparent_60%),#FEFDF9] bg-fixed`}
+      className="font-[family-name:var(--font-outfit)] min-h-screen leading-normal text-[#26263A] [background:radial-gradient(60rem_36rem_at_0%_0%,#FFF9E0,transparent_60%),radial-gradient(60rem_40rem_at_100%_100%,#F3F0FD,transparent_60%),#FEFDF9] bg-fixed"
     >
       <style>{keyframes}</style>
 
